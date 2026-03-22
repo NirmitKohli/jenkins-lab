@@ -1,0 +1,15 @@
+<project xmlns="h p://maven.apache.org/POM/4.0.0"> 
+<modelVersion>4.0.0</modelVersion> 
+<groupId>com.devops</groupId> 
+<ar factId>jenkins-lab</ar factId> 
+<version>1.0</version> 
+<build> 
+<sourceDirectory>src</sourceDirectory> 
+<plugins> 
+<plugin> 
+<ar factId>maven-compiler-plugin</ar factId> 
+<version>3.8.1</version> 
+</plugin> 
+</plugins> 
+</build> 
+</project>
